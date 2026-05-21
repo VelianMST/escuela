@@ -1,0 +1,14 @@
+# Carpetas generadas por NetBeans / Ant
+/build/
+/dist/
+
+# Configuracion local de NetBeans (rutas especificas de tu maquina)
+/nbproject/private/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Clases compiladas y artefactos
+*.class
+*.war

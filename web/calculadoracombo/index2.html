@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Calculadora</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <form name="formulario" method="post" action="calcular.jsp">
+            <h2>Calculadora</h2>
+
+            Primer valor:
+            <input type="text" name="valor1"><br><br>
+
+            Segundo valor:
+            <input type="text" name="valor2"><br><br>
+
+            Operación:
+            <select name="operacion">
+                <option value="suma">Suma</option>
+                <option value="resta">Resta</option>
+                <option value="multiplica">Multiplicación</option>
+                <option value="divide">División</option>
+            </select><br><br>
+
+            <input type="submit" value="Calcular">
+        </form>
+    </body>
+</html>

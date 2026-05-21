@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>combo</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script>
+    function foquito(){
+        var sdatito1 = document.getElementById("idatito");
+        sdatito1.focus();
+    }
+
+    function validar(){
+        var jsformita = document.getElementById("formita");
+        var sdatito1 = document.getElementById("idatito");
+        var sdatito2 = document.getElementById("idatito2");
+        var scombito = document.getElementById("combitoo");
+
+        if(sdatito1.value.length === 0){
+            alert("teclea datos");
+            sdatito1.focus();
+            return false;
+        }
+
+        if(sdatito2.value.length === 0){
+            alert("teclea datos");
+            sdatito2.focus();
+            return false;
+        }
+        var dato = scombito.options[scombito.selectedIndex].index;
+        if ( dato>0)
+            jsformita.submit();
+        else
+            alert ("selecciona alguna opcion");
+    }
+        </script>
+    </head>
+    <body onload="foquito()">
+    <div>
+        <form id="formita" action="comboopera.jsp" method="post">
+            <b>operaciones</b>
+            <br><br><br>
+            dato <input type="text" name="datito" id="idatito"/>
+            dato <input type="text" name="datito2" id="idatito2"/>
+            <br><br><br>
+            <select name="combito" id="combitoo">
+                <option selected disabled>selecciona una opcion</option>
+                <option>sumar</option>
+                <option>restar</option>
+                <option>multiplicar</option>
+                <option>dividir</option>
+            </select>
+            <br><br><br>
+            <input type="submit" name="ok" value="ejecutar" onclick="return validar()">
+            <br>
+        </form>
+    </div>
+    </body>
+</html>
